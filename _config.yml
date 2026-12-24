@@ -1,0 +1,6 @@
+title: Zoltan Lucas
+description: Multimedia content creator and creative lead in Jersey City, NJ. Video, social graphics, original storytelling and newsroom leadership.
+url: https://zoltan5000.github.io
+baseurl: /ZL-portfolio
+markdown: kramdown
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

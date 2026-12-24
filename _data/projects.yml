@@ -1,0 +1,363 @@
+# HOW TO EDIT
+# Each block starting "- id:" is an organization. Its "items" are the work samples.
+#   credit:  individual | collaborative | newsroom   (sets the credit label)
+#   tags:    video, design, social, direction, journalism, growth   (sets the filters)
+#   youtube: the video ID from a YouTube link; adds the thumbnail and player
+#   image:   optional path to your own graphic, e.g. assets/work/poster.jpg (add image_alt too)
+#   links:   note is optional, e.g. "Archived" or "May require sign-in"
+
+- id: tyt
+  color: yellow
+  name: TYT Investigates
+  short: TYT
+  years: 2020–2022
+  role: Assistant Editor and Investigative Assistant
+  summary: Daily video and original accountability reporting for a national digital news network.
+  contribution:
+    - Managed a small team producing daily video content.
+    - Contributed to social graphics, thumbnails, video production, scripts and promotional content.
+    - Coordinated between the editorial, video, graphics, marketing and social media teams.
+    - Used YouTube Studio and Google Analytics to inform creative decisions.
+  items:
+    - title: Psaki SHUTS DOWN Fox
+      youtube: khvY3azFvrQ
+      date: August 27, 2021
+      stat: About 125,700 views
+      credit: newsroom
+      tags: [video, social, growth]
+      contribution: Published by the team during my tenure, when I helped manage daily video production.
+    - title: Doocy's Gotcha Question COMPLETELY Misses
+      youtube: jvvvBKBoFVU
+      date: January 26, 2022
+      stat: About 33,800 views
+      credit: newsroom
+      tags: [video, social, growth]
+      contribution: Published by the team during my tenure, when I helped manage daily video production.
+    - title: Psaki BRUTALLY Slams Trump For "Lies"
+      youtube: cvZ8GhLoFPU
+      date: January 6, 2022
+      stat: About 33,400 views
+      credit: newsroom
+      tags: [video, social, growth]
+      contribution: Published by the team during my tenure, when I helped manage daily video production.
+    - title: 'Psaki: Haitian Migrant Videos "HORRIBLE To Watch"'
+      youtube: DYmRpL-HFc4
+      date: September 22, 2021
+      stat: About 12,900 views
+      credit: newsroom
+      tags: [video, social, growth]
+      contribution: Published by the team during my tenure, when I helped manage daily video production.
+    - title: TYT Guide to Swing-State Election Returns
+      date: November 2, 2020
+      byline: By Jonathan Larsen and Zoltan Lucas
+      credit: collaborative
+      tags: [journalism]
+      summary: A plain-language election-night guide to the laws, history and officials of the states most likely to decide the presidency.
+      contribution: Co-author.
+      links:
+        - { label: Read the guide at TYT, url: "https://tyt.com/reports/investigates/2020/11/02/2Qr7fGEsnsQxwNJ6DlPf6x" }
+    - title: National Prayer Breakfast investigative series
+      date: "2021"
+      byline: By Jonathan Larsen, with additional research by Zoltan Lucas and Jamia Zarzuela
+      credit: collaborative
+      tags: [journalism]
+      summary: An investigation of the organization behind the National Prayer Breakfast, republished by Salon and Crooks and Liars.
+      contribution: Research and reporting support across the series.
+      links:
+        - { label: Bias and theocracy (Salon), url: "https://www.salon.com/2021/09/03/bias-theocracy-and-lies-inside-the-secretive-organization-behind-the-national-prayer-breakfast_partner/" }
+        - { label: Who secretly bankrolls it (Crooks and Liars), url: "https://crooksandliars.com/2021/10/who-secretly-bankrolls-national-prayer" }
+        - { label: Mike Lindell's role (Crooks and Liars), url: "https://crooksandliars.com/2021/09/lindell-jesus-christ-trump" }
+    - title: Progressives Push as Historic Voting Rights Battle Begins in the Senate
+      date: May 11, 2021
+      byline: By Zoltan Lucas
+      credit: individual
+      tags: [journalism]
+      contribution: Reporter and writer.
+      links:
+        - { label: Read the story at TYT, url: "https://tyt.com/reports/tyt-news/2021/05/11/7LvQoYdblLh1euqOS06zBP" }
+  more:
+    - { label: Staff profile at TYT, url: "https://tyt.com/about/talent/2st2JjMwyw0iZNueV0NXtQ" }
+    - { label: TYT Investigates on YouTube, url: "https://www.youtube.com/@TYTInvestigatesReports" }
+
+- id: tnm
+  color: cyan
+  name: The News Movement
+  short: The News Movement
+  years: "2022"
+  role: Digital Producer
+  summary: Short-form news made for TikTok and Instagram, during the company's U.S. launch.
+  contribution:
+    - Shot, produced and edited social-first videos.
+    - Created visual explainers and listicle-style graphics.
+    - Adapted stories for TikTok and Instagram.
+    - Developed creative formats for Gen Z audiences.
+  items:
+    - title: Short-form news video for TikTok and Instagram
+      date: Summer 2022
+      credit: collaborative
+      tags: [video, social, direction]
+      summary: Vertical video built for the feed. The channels show the company's full output, including work made after my time there.
+      contribution: Shooting, producing and editing as part of the launch team.
+      links:
+        - { label: The News Movement on TikTok, url: "https://www.tiktok.com/@thenewsmovement", note: May require sign-in }
+        - { label: The News Movement on Instagram, url: "https://www.instagram.com/thenewsmovement/", note: May require sign-in }
+    - title: Visual explainers and listicle graphics
+      date: Summer 2022
+      credit: collaborative
+      tags: [design, social]
+      summary: Swipeable graphics that break a news story into quick, readable frames.
+      contribution: Creating graphics and helping develop repeatable formats for Gen Z audiences.
+      links:
+        - { label: All official channels, url: "https://linktr.ee/thenewsmovement" }
+        - { label: How the newsroom works (Reuters Institute), url: "https://reutersinstitute.politics.ox.ac.uk/news/news-movement-creating-social-first-outlet-firm-focus-young-audiences" }
+
+- id: haitian-times
+  color: green
+  name: The Haitian Times
+  short: Haitian Times
+  years: 2024–2025
+  role: Deputy Editor
+  summary: Editorial and creative leadership at a national newsroom covering the Haitian diaspora.
+  contribution:
+    - Created and contributed to social graphics and promotional content in Canva and Adobe Creative Suite.
+    - Developed story concepts, copy, visual packaging and content strategy.
+    - Ran daily production and the editorial calendar, and helped lead the move to daily publishing.
+    - Mentored reporters, editors and contributors.
+    - Used audience analytics to optimize content.
+    - Worked with software engineers to help develop a custom GPT for editorial workflows.
+  items:
+    - title: "Léogâne celebrates Haiti's historic World Cup qualification | Fans take to the streets"
+      youtube: x4-K2pRr7bA
+      date: November 2025
+      credit: newsroom
+      tags: [video, social]
+      contribution: Published by the team during my tenure as Deputy Editor.
+    - title: "Port de Paix goes wild after Haiti qualifies for 2026 World Cup | Street celebrations"
+      youtube: AFjFlriZYII
+      date: November 2025
+      credit: newsroom
+      tags: [video, social]
+      contribution: Published by the team during my tenure as Deputy Editor.
+    - title: "'Grenadye, Alaso!' Haiti jubilant as national qualifies for FIFA World Cup 26"
+      youtube: ZAJ9Y6zlDgw
+      date: November 2025
+      credit: newsroom
+      tags: [video, social]
+      contribution: Published by the team during my tenure as Deputy Editor.
+    - title: Fear of deportation empties Little Haiti's streets, businesses feel the impact
+      date: February 3, 2025
+      byline: Written and photographed by Allison Hunter
+      credit: collaborative
+      tags: [direction, journalism]
+      summary: How the threat of immigration raids changed daily life and trade in Brooklyn's Little Haiti. Co-published with THE CITY and later carried by the Queens Daily Eagle.
+      contribution: Creative concept, commissioning and editorial leadership.
+      links:
+        - { label: Read the story at The Haitian Times, url: "https://haitiantimes.com/2025/02/03/brooklyn-little-haiti-feels-deportation-fear/" }
+        - { label: "Queens Daily Eagle, page 10", url: "https://queenseagle.com/s/QDE-020525-low-res-file.pdf#page=10", note: PDF }
+    - title: Social graphics, video and promotional content
+      date: September 2024 – December 2025
+      credit: newsroom
+      tags: [design, social, video, growth, direction]
+      summary: The publication's Instagram, YouTube and link hub, where graphics, explainers and event promotion ran throughout my tenure.
+      contribution: Creating and contributing to graphics, and shaping copy, packaging and strategy across the team's output.
+      links:
+        - { label: The Haitian Times on Instagram, url: "https://www.instagram.com/haitiantimes/", note: May require sign-in }
+        - { label: The Haitian Times on YouTube, url: "https://www.youtube.com/@HaitianTimes" }
+        - { label: All official channels, url: "https://linktr.ee/haitiantimes" }
+    - title: Where NYC's top mayoral candidates stand on sanctuary laws shielding immigrants
+      date: June 17, 2025
+      byline: By Macollvie J. Neel, Zoltan Lucas and Allison Hunter
+      credit: collaborative
+      tags: [journalism]
+      summary: A voter guide built from interviews with five candidates on immigration, ICE cooperation and sanctuary policy.
+      contribution: Co-author.
+      links:
+        - { label: Read the guide at The Haitian Times, url: "https://haitiantimes.com/2025/06/17/new-york-mayoral-race-2025-immigration-sanctuary-stance/" }
+    - title: "Scott Stringer on housing, immigrant protections and Flatbush cleanup: ‘I have skin in the game’"
+      date: June 9, 2025
+      byline: By Zoltan Lucas
+      credit: individual
+      tags: [journalism]
+      contribution: Interviewer and writer.
+      links:
+        - { label: Read the interview at The Haitian Times, url: "https://haitiantimes.com/2025/06/09/scott-stringer-qa-nyc-mayor-race-2025/" }
+    - title: Haitian high school student in New York released from ICE custody amid TPS battle
+      date: July 14, 2025
+      byline: By The Haitian Times and Zoltan Lucas
+      credit: individual
+      tags: [journalism]
+      contribution: Reporter and writer.
+      links:
+        - { label: Read the story at The Haitian Times, url: "https://haitiantimes.com/2025/07/14/haitian-student-released-ice-tps-ny/" }
+    - title: "Did You Know? A look back at the rise and fall of Haiti Trans Air"
+      date: November 14, 2024
+      byline: By Zoltan Lucas
+      credit: individual
+      tags: [journalism]
+      summary: The story of the Haitian-owned airline that took off after the Duvalier era and was grounded by 1995.
+      contribution: Reporter and writer for the publication's Did You Know? history and culture series.
+      links:
+        - { label: Read the explainer at The Haitian Times, url: "https://haitiantimes.com/2024/11/14/haitian-owned-airlines-history/" }
+        - { label: "Print edition, page 10 (University of Florida)", url: "https://ufdcimages.uflib.ufl.edu/UF/00/09/88/09/01156/2024-11-27.pdf#page=10", note: Archived PDF }
+    - title: Trump's closure of humanitarian parole devastates Haitian migrants
+      date: January 24, 2025
+      byline: By Juhakenson Blaise, Fritznel D. Octave and Zoltan Lucas
+      credit: collaborative
+      tags: [journalism]
+      summary: What ending the humanitarian parole program meant for Haitian families.
+      contribution: Co-author.
+      links:
+        - { label: Read the story at The Haitian Times, url: "https://haitiantimes.com/2025/01/24/trump-ends-humanitarian-parole-for-haitians-biden-program/" }
+    - title: Community posts for Carnival and the NYC election
+      date: January and June 2025
+      credit: newsroom
+      tags: [social, growth]
+      summary: LinkedIn posts bringing cultural coverage and local election reporting to the publication's professional audience.
+      contribution: Published by the team during my tenure as Deputy Editor.
+      links:
+        - { label: Cap-Haïtien Carnival 2025, url: "https://www.linkedin.com/posts/haitian-times_cap-ha%C3%AFtien-kicks-off-carnival-2025-inaugurates-activity-7287566456802717696-xY5M", note: May require sign-in }
+        - { label: NYC election 2025, url: "https://pe.linkedin.com/posts/haitian-times_nyc-nyc2025-haitianvoices-activity-7343720962015543298-Afse", note: May require sign-in }
+    - title: Haitian Community Summit, Indianapolis
+      date: May 1–3, 2025
+      credit: newsroom
+      tags: [social, direction, growth]
+      summary: A three-day gathering hosted by The Haitian Times at Indy's Global Village, bringing together Haitian leaders, scholars and community members.
+      contribution: Newsroom event held during my tenure as Deputy Editor.
+      links:
+        - { label: Event coverage (Mirror Indy), url: "https://mirrorindy.org/indianapolis-haitian-community-summit-indy-global-village-2025/" }
+        - { label: Partner promotion (NAAHP), url: "https://www.linkedin.com/posts/national-alliance-for-the-advancement-of-haitian-professionals-naahp_join-the-the-haitian-times-at-the-haitian-activity-7313545818853003264-O19d", note: May require sign-in }
+    - title: 2025 Maria Ressa Prize for Courage in Local or Independent Journalism
+      date: "2025"
+      credit: newsroom
+      tags: [journalism]
+      summary: Awarded to The Haitian Times by the University of Maryland's Philip Merrill College of Journalism for its reporting on false claims about Haitian refugees during the 2024 campaign.
+      contribution: Newsroom recognition received during my tenure as Deputy Editor.
+      links:
+        - { label: Read the announcement (Merrill College), url: "https://merrill.umd.edu/articles/merrill-college-announces-2025-winners-maria-ressa-prizes-courage-journalism" }
+
+- id: crime-report
+  color: magenta
+  name: The Crime Report
+  short: Crime Report
+  years: 2022–2024
+  role: Deputy Editor (Research & Media) and Archival Coordinator
+  summary: A national criminal justice news service at John Jay College. It closed in December 2023, so some links below lead to archived copies.
+  contribution:
+    - Created and contributed to social graphics and promotional materials.
+    - Produced and revamped the daily paid newsletter.
+    - Managed editorial production, content design and publication workflows.
+    - Coordinated creative projects with marketing, IT and design teams.
+    - Mentored contributors and interns.
+    - Helped preserve the website and its digital assets after the publication closed.
+  items:
+    - title: 18th Annual Harry Frank Guggenheim Symposium on Crime in America
+      date: October 2023
+      credit: collaborative
+      tags: [design, direction, social]
+      summary: A national conference for journalists covering criminal justice, hosted at John Jay College with The Crime Report.
+      contribution: Event communications, promotional materials, stakeholder coordination and webinar production support.
+      links:
+        - { label: Event page (John Jay College), url: "https://www.jjay.cuny.edu/news-events/events/18th-annual-guggenheim-crime-america-symposium" }
+        - { label: Partnership details (John Jay College), url: "https://www.jjay.cuny.edu/about/president-karol-v-mason/future-public-safety-initiative/future-public-safety-events" }
+        - { label: Symposium history (HFG Foundation), url: "https://www.hfg.org/crime-in-america/" }
+    - title: Final publication update to newsletter readers
+      date: December 8, 2023
+      byline: By Audrey Nielsen and Zoltan Lucas, interim editorial team
+      credit: collaborative
+      tags: [direction, journalism]
+      summary: The announcement telling readers that The Crime Report would close after 15 years, and what would happen to its archive.
+      contribution: Co-author.
+      links:
+        - { label: Read the newsletter (Google Groups), url: "https://groups.google.com/g/colorado-cure/c/8y5VjaW3kcg", note: Archived }
+        - { label: Republished by Smith Forensic Blog, url: "https://smithforensic.blogspot.com/2023/12/looking-back-at-2023-part-4-farewell-to.html?m=0" }
+    - title: DOJ White-Collar Crime Prosecutions Continue Decline
+      date: February 14, 2023
+      byline: By Zoltan Lucas
+      credit: individual
+      tags: [journalism]
+      summary: Data-driven reporting on federal white-collar prosecutions, cited by the research organization TRAC.
+      contribution: Reporter and writer.
+      links:
+        - { label: See the citation at TRAC, url: "https://tracreports.org/tracatwork/detail/A5287.html" }
+    - title: Website, newsletter and social archive
+      date: November 2022 – December 2023
+      credit: newsroom
+      tags: [design, social]
+      summary: Saved copies of the site and its channels from the period I worked on content design and publication.
+      contribution: Content design, newsletter production and archive coordination as part of the team.
+      links:
+        - { label: Site captures (Internet Archive), url: "https://web.archive.org/web/2023*/thecrimereport.org", note: Archived }
+        - { label: The Crime Report on LinkedIn, url: "https://www.linkedin.com/company/thecrimereport", note: May require sign-in }
+        - { label: The Crime Report on YouTube, url: "https://www.youtube.com/channel/UCNAsuNKNluiwAQVzWhzJ4WA" }
+
+- id: dead-wrong
+  color: red
+  name: Dead Wrong
+  short: Dead Wrong
+  years: "2023"
+  role: Investigative reporter, Craig Newmark Graduate School of Journalism at CUNY
+  summary: A multimedia investigation of the funeral industry, published by the NYCity News Service.
+  contribution:
+    - Pitched the original investigation.
+    - Co-reported it with the project team.
+    - Analyzed federal inspection records and filed FOIA requests.
+  items:
+    - title: "Dead Wrong: inside the funeral industry"
+      date: "2023"
+      byline: Reported by Sadie Brown, Jesús Chapa Malacara, Lara Heard, Thomas Hughes, Zoltan Lucas and Ariana Perez-Castells. Photography by Joe Caffrey, Sarah Luft, Michael Matteo, Brianna Poulos and Hannah-Kathryn Valles.
+      credit: collaborative
+      tags: [journalism, direction]
+      summary: The team examined court documents, state and federal enforcement actions and customer complaints.
+      contribution: Original pitch, co-reporting, inspection-record analysis and FOIA requests.
+      links:
+        - { label: View the project, url: "https://deadwrong.nycitynewsservice.com/" }
+    - title: Two national awards for the project team
+      date: 2023–2024
+      credit: collaborative
+      tags: [journalism]
+      summary: National winner for Investigative Reporting in the Society of Professional Journalists' 2023 Mark of Excellence Awards, and second place in the 2023 AEJMC student web competition.
+      contribution: Recognized as a member of the reporting team.
+      links:
+        - { label: SPJ national winners, url: "https://www.spj.org/mark-of-excellence-awards-2023-national-winners-and-finalists/" }
+        - { label: "AEJMC program, page 125", url: "https://higherlogicdownload.s3.amazonaws.com/AEJMC/75e1f437-036f-473d-bf5c-8129413b5d75/UploadedImages/ProgramCopySunday-Thursday071123.pdf#page=125", note: PDF }
+
+- id: next-publius
+  color: blue
+  name: Next Publius
+  short: Next Publius
+  years: 2020–2021
+  role: Co-Founder and Editor
+  summary: A digital publication on politics by and for Gen Z, built from scratch.
+  contribution:
+    - Co-founded the publication and set its editorial direction.
+    - Managed contributors and worked with designers.
+    - Developed original content and audience strategy.
+  items:
+    - title: Building a publication for Gen Z readers
+      date: 2020–2021
+      credit: collaborative
+      tags: [direction, growth, social]
+      summary: Articles and conversation meant to bring opposing viewpoints together. Finalist for American Public Media Group's Next Challenge for Media & Journalism.
+      contribution: Co-founder and editor, leading contributors, content and audience strategy.
+      links:
+        - { label: Next Publius on Spotify, url: "https://open.spotify.com/show/6EERWDavvj6RRlA1ZW0KTd" }
+
+- id: audio
+  color: grey
+  name: Audio, arts and entertainment
+  short: Audio and arts
+  role: Additional multimedia experience
+  summary: Podcast, radio and magazine work.
+  items:
+    - title: uInterview and uPolitics
+      credit: collaborative
+      tags: [journalism]
+      contribution: Celebrity interview podcast production and political news reporting.
+    - title: WHCR 90.3 FM
+      credit: collaborative
+      tags: [journalism]
+      contribution: Radio hosting and community programming.
+    - title: "Review: Literature and Arts of the Americas"
+      credit: collaborative
+      tags: [social, direction]
+      contribution: Social media, editorial production and promotional events.

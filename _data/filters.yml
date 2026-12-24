@@ -1,0 +1,6 @@
+- { id: video, label: Video }
+- { id: design, label: Graphic design }
+- { id: social, label: Social content }
+- { id: direction, label: Creative direction }
+- { id: journalism, label: Multimedia journalism }
+- { id: growth, label: Audience growth }

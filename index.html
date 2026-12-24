@@ -1,0 +1,53 @@
+---
+layout: default
+---
+<a class="skip" href="#work">Skip to work</a>
+<header class="hero">
+<div class="intro">
+<h1>Zoltan Lucas</h1>
+<div class="pitch">
+<p class="lead">Multimedia content creator and creative lead in Jersey City, NJ.</p>
+<p>I'm an award-winning journalist and editor with more than six years of experience making digital video, creating social graphics, developing original stories and leading creative teams.</p>
+<p class="cta"><a href="https://muckrack.com/zoltan-lucas">Contact me on Muck Rack</a><a href="https://muckrack.com/zoltan-lucas/portfolio">Read my full clips</a></p>
+</div>
+</div>
+<nav class="bars" aria-label="Projects">
+{% for p in site.data.projects %}<a class="bar c-{{ p.color }}" href="#{{ p.id }}"><span class="bar-name">{{ p.short }}</span>{% if p.years %}<span class="bar-years">{{ p.years }}</span>{% endif %}</a>
+{% endfor %}</nav>
+</header>
+<main id="work">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">What the teams I worked on achieved</h2>
+<dl>{% for r in site.data.results %}<div><dt>{{ r.what }} <span>at {{ r.where }}</span></dt><dd>{{ r.figure }}</dd></div>{% endfor %}</dl>
+<p>These are publication results I contributed to as part of each team.</p>
+</section>
+<div class="filters" role="group" aria-label="Filter work by type" hidden>
+<button type="button" data-filter="" aria-pressed="true">All work</button>
+{% for f in site.data.filters %}<button type="button" data-filter="{{ f.id }}" aria-pressed="false">{{ f.label }}</button>
+{% endfor %}</div>
+<p class="vh" id="status" role="status"></p>
+{% for p in site.data.projects %}
+<section class="project" id="{{ p.id }}" aria-labelledby="{{ p.id }}-title">
+<div class="band c-{{ p.color }}">
+<h2 id="{{ p.id }}-title">{{ p.name }}</h2>
+<p class="role">{{ p.role }}{% if p.years %}<br>{{ p.years }}{% endif %}</p>
+</div>
+<div class="body">
+<div class="about">
+<p class="summary">{{ p.summary }}</p>
+{% if p.contribution %}<h3>About my contribution</h3>
+<ul>{% for c in p.contribution %}<li>{{ c }}</li>{% endfor %}</ul>{% endif %}
+{% if p.more %}<ul class="links">{% for l in p.more %}<li><a href="{{ l.url }}">{{ l.label }}</a></li>{% endfor %}</ul>{% endif %}
+</div>
+<div class="items">{% for i in p.items %}{% include item.html item=i %}{% endfor %}</div>
+</div>
+</section>
+{% endfor %}
+</main>
+<footer>
+<h2>Let's make something people want to watch.</h2>
+<p>I'm looking for senior social content, multimedia production, creative production and digital communications roles.</p>
+<p class="cta"><a href="https://muckrack.com/zoltan-lucas">Contact me on Muck Rack</a><a href="https://muckrack.com/zoltan-lucas/portfolio">Read my full clips</a></p>
+<p class="fine">Videos, headlines and articles belong to their publishers. Credits follow the published bylines, and team work is labeled as collaborative work or newsroom output. View counts are approximate.</p>
+</footer>
+<script src="{{ site.baseurl }}/assets/site.js" defer></script>

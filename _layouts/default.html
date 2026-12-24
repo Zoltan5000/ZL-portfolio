@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% assign home = site.url | append: site.baseurl | append: "/" %}
+<title>{% if page.title %}{{ page.title }} | {% endif %}Zoltan Lucas | Multimedia Content Creator & Creative Lead</title>
+<meta name="description" content="{{ site.description }}">
+{% if page.noindex %}<meta name="robots" content="noindex">{% else %}<link rel="canonical" href="{{ home }}">{% endif %}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zoltan Lucas">
+<meta property="og:title" content="Zoltan Lucas, Multimedia Content Creator & Creative Lead">
+<meta property="og:description" content="{{ site.description }}">
+<meta property="og:url" content="{{ home }}">
+<meta property="og:image" content="{{ home }}assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Zoltan Lucas, Multimedia Content Creator and Creative Lead, above seven television color bars">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="{{ site.baseurl }}/assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="{{ site.baseurl }}/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","name":"Zoltan Lucas","jobTitle":"Multimedia Content Creator & Creative Lead","url":"{{ home }}","address":{"@type":"PostalAddress","addressLocality":"Jersey City","addressRegion":"NJ","addressCountry":"US"},"sameAs":["https://muckrack.com/zoltan-lucas","https://haitiantimes.com/author/zoltan/"]}}
+</script>
+</head>
+<body>
+{{ content }}
+</body>
+</html>

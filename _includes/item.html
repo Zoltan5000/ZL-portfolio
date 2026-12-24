@@ -1,0 +1,20 @@
+{% assign i = include.item %}
+<article class="item{% if i.youtube %} item-video{% endif %}{% if i.image %} item-image{% endif %}" data-tags="{{ i.tags | join: ' ' }}">
+{% if i.youtube %}
+<a class="player" href="https://www.youtube.com/watch?v={{ i.youtube }}" data-video="{{ i.youtube }}" data-title="{{ i.title | escape }}" aria-label="Play video: {{ i.title | escape }}">
+<img src="https://i.ytimg.com/vi/{{ i.youtube }}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+<span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M7 4v16l13-8z"/></svg></span>
+</a>
+{% elsif i.image %}
+<img class="art" src="{{ site.baseurl }}/{{ i.image }}" alt="{{ i.image_alt | escape }}" loading="lazy">
+{% endif %}
+<h3>{{ i.title }}</h3>
+<p class="meta"><span class="credit credit-{{ i.credit }}">{% case i.credit %}{% when 'individual' %}Individual work{% when 'collaborative' %}Collaborative work{% else %}Newsroom output{% endcase %}</span>{% if i.date %}<span>{{ i.date }}</span>{% endif %}{% if i.stat %}<span>{{ i.stat }}</span>{% endif %}</p>
+{% if i.summary %}<p>{{ i.summary }}</p>{% endif %}
+{% if i.byline %}<p class="byline">{{ i.byline }}</p>{% endif %}
+<p class="mine"><strong>{% if i.credit == 'newsroom' %}My role{% else %}My contribution{% endif %}</strong> {{ i.contribution }}</p>
+{% if i.links or i.youtube %}<ul class="links">
+{% if i.youtube %}<li><a href="https://www.youtube.com/watch?v={{ i.youtube }}">Watch on YouTube<span class="vh">: {{ i.title }}</span></a></li>{% endif %}
+{% for l in i.links %}<li><a href="{{ l.url }}">{{ l.label }}</a>{% if l.note %} <span class="note">({{ l.note }})</span>{% endif %}</li>{% endfor %}
+</ul>{% endif %}
+</article>
