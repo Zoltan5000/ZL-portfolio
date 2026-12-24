@@ -19,6 +19,24 @@
     - Coordinated between the editorial, video, graphics, marketing and social media teams.
     - Used YouTube Studio and Google Analytics to inform creative decisions.
   items:
+    - title: HUGE National Prayer Breakfast SECRET Uncovered by TYT Investigates
+      youtube: RiK1-8OluI8
+      date: October 12, 2021
+      stat: About 187,000 views
+      credit: newsroom
+      tags: [video, social, growth, journalism]
+      summary: The Young Turks' main show covers the team's investigation into who funds the National Prayer Breakfast.
+      contribution: Credited with additional research on the investigation the segment covers.
+    - title: Inside the Family series graphic
+      image: assets/work/tyt-inside-the-family.jpg
+      image_alt: "Series title graphic reading Inside the Family in white block letters on a red and orange background, with a cross forming the letter T."
+      date: "2021"
+      credit: newsroom
+      tags: [design, social]
+      summary: Title art for the TYT Investigates series on the group behind the National Prayer Breakfast.
+      contribution: Team design used on the series while I was on staff. I was credited with additional research on its stories.
+      links:
+        - { label: See it on the series at TYT, url: "https://tyt.com/stories/2E4lb3zIDV37rdUAwsh1zn/7K5fbfFNXj9lcqTMpHEVRS" }
     - title: Psaki SHUTS DOWN Fox
       youtube: khvY3azFvrQ
       date: August 27, 2021
@@ -126,6 +144,17 @@
     - Used audience analytics to optimize content.
     - Worked with software engineers to help develop a custom GPT for editorial workflows.
   items:
+    - title: Not Yet Gone, But Forgotten
+      image: assets/work/haitian-times-not-yet-gone.jpg
+      image_alt: "Collage of elderly survivors in front of Haitian and Dominican flags and newsprint, titled Not Yet Gone, But Forgotten: The Last Survivors of the 1937 Parsley Massacre Speak."
+      date: October 2024
+      credit: newsroom
+      tags: [design, social, journalism]
+      summary: Lead collage for a series in which the last survivors of the 1937 Parsley Massacre tell their stories.
+      contribution: Newsroom design published during my tenure as Deputy Editor.
+      links:
+        - { label: Read the series at The Haitian Times, url: "https://haitiantimes.com/2026/10/04/dominican-haitian-parsley-massacre-survivors-series/", note: Republished 2026 }
+        - { label: "Reporter's essay by Edxon Francisque", url: "https://haitiantimes.com/2024/10/11/haitian-trujillo-parsley-massacre-reporters-essay/" }
     - title: "Léogâne celebrates Haiti's historic World Cup qualification | Fans take to the streets"
       youtube: x4-K2pRr7bA
       date: November 2025
@@ -251,10 +280,12 @@
     - Helped preserve the website and its digital assets after the publication closed.
   items:
     - title: 18th Annual Harry Frank Guggenheim Symposium on Crime in America
-      date: October 2023
+      image: assets/work/crime-report-symposium-2023.jpg
+      image_alt: "Event graphic: Harry Frank Guggenheim Symposium on Crime in America. Reporting on Gun Violence: Engaging the Public on the Issues and Equitable Solutions. October 4-5, 2023."
+      date: October 4–5, 2023
       credit: collaborative
       tags: [design, direction, social]
-      summary: A national conference for journalists covering criminal justice, hosted at John Jay College with The Crime Report.
+      summary: A national conference for journalists covering criminal justice, hosted at John Jay College with The Crime Report. Shown here is the event team's graphic.
       contribution: Event communications, promotional materials, stakeholder coordination and webinar production support.
       links:
         - { label: Event page (John Jay College), url: "https://www.jjay.cuny.edu/news-events/events/18th-annual-guggenheim-crime-america-symposium" }
@@ -288,7 +319,6 @@
       links:
         - { label: Site captures (Internet Archive), url: "https://web.archive.org/web/2023*/thecrimereport.org", note: Archived }
         - { label: The Crime Report on LinkedIn, url: "https://www.linkedin.com/company/thecrimereport", note: May require sign-in }
-        - { label: The Crime Report on YouTube, url: "https://www.youtube.com/channel/UCNAsuNKNluiwAQVzWhzJ4WA" }
 
 - id: dead-wrong
   color: red
