@@ -19,6 +19,16 @@
     - Coordinated between the editorial, video, graphics, marketing and social media teams.
     - Used YouTube Studio and Google Analytics to inform creative decisions.
   items:
+    - title: Mike Lindell Threatens TYT Investigates for Uncovering THIS Secret
+      youtube: hDq3wTYb4QU
+      date: September 3, 2021
+      stat: More than 1 million views
+      credit: newsroom
+      tags: [video, design, social, growth, journalism]
+      summary: The Young Turks' main show covers the team's reporting on Mike Lindell's ties to the group behind the National Prayer Breakfast. Video and thumbnail by The Young Turks.
+      contribution: Credited with additional research and reporting on the story the segment covers.
+      links:
+        - { label: Read the story (Crooks and Liars), url: "https://crooksandliars.com/2021/09/lindell-jesus-christ-trump" }
     - title: HUGE National Prayer Breakfast SECRET Uncovered by TYT Investigates
       youtube: RiK1-8OluI8
       date: October 12, 2021
@@ -76,7 +86,7 @@
         - { label: Read the guide at TYT, url: "https://tyt.com/reports/investigates/2020/11/02/2Qr7fGEsnsQxwNJ6DlPf6x" }
     - title: National Prayer Breakfast investigative series
       date: "2021"
-      byline: By Jonathan Larsen, with additional research by Zoltan Lucas and Jamia Zarzuela
+      byline: By Jonathan Larsen, with additional research and reporting by Zoltan Lucas and Jamia Zarzuela
       credit: collaborative
       tags: [journalism]
       summary: An investigation of the organization behind the National Prayer Breakfast, republished by Salon and Crooks and Liars.
@@ -144,17 +154,6 @@
     - Used audience analytics to optimize content.
     - Worked with software engineers to help develop a custom GPT for editorial workflows.
   items:
-    - title: Not Yet Gone, But Forgotten
-      image: assets/work/haitian-times-not-yet-gone.jpg
-      image_alt: "Collage of elderly survivors in front of Haitian and Dominican flags and newsprint, titled Not Yet Gone, But Forgotten: The Last Survivors of the 1937 Parsley Massacre Speak."
-      date: October 2024
-      credit: newsroom
-      tags: [design, social, journalism]
-      summary: Lead collage for a series in which the last survivors of the 1937 Parsley Massacre tell their stories.
-      contribution: Newsroom design published during my tenure as Deputy Editor.
-      links:
-        - { label: Read the series at The Haitian Times, url: "https://haitiantimes.com/2026/10/04/dominican-haitian-parsley-massacre-survivors-series/", note: Republished 2026 }
-        - { label: "Reporter's essay by Edxon Francisque", url: "https://haitiantimes.com/2024/10/11/haitian-trujillo-parsley-massacre-reporters-essay/" }
     - title: "Léogâne celebrates Haiti's historic World Cup qualification | Fans take to the streets"
       youtube: x4-K2pRr7bA
       date: November 2025
